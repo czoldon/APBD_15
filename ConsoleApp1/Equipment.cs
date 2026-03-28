@@ -8,12 +8,11 @@ public abstract class Equipment
     public string Name { get; set; }
     public EquipmentStatus Status { get; set; }
 
-    protected Equipment(int id, string name, EquipmentStatus status)
+    protected Equipment(string name)
     {
         Id = _nextId++;
         Name = name;
-        Status = status;
+        Status = EquipmentStatus.Available;
     }
-    
 }
     
